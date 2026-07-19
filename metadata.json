@@ -1,0 +1,6 @@
+{
+  "name": "Task Payment Calculator",
+  "description": "Calculate and manage monthly employee payments based on completed tasks, with custom rules, settings, and local database persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
